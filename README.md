@@ -1,4 +1,4 @@
-# CSE103 Lab Portfolio — K.R. Mangalam University
+## CAPSTONE PROJECT
 
 A combined overview of **CSE103** coursework, lab exercises, scripts, flowcharts, Git/GitHub workflows, API queries, and portfolio deliverables compiled from the uploaded lab documents.
 
